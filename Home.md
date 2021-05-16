@@ -3,7 +3,7 @@
   음식 데이터들과 채식주의 범주를 다루어 베지테리언에게 유용한 음식 정보를 제공합니다.
 </p>
 
-## project가 가지고 있는 대략적인 기능 설명
+## [project가 가지고 있는 대략적인 기능 설명](https://github.com/LeeShinwon/2021OSS_teamproject/wiki/완성된-함수)
 <p>CRUD 기능: 데이터를 Create, Read, Update, Delete할 수 있습니다.<br>
   File I/O 기능: 파일 데이터를 저장하고 업로드 할 수 있습니다.<br><br>
   이 mini project에는 <b>분석하기 기능</b>과 <b>검색하기 기능</b>이 있습니다. <br>
